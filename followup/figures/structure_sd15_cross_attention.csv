@@ -1,0 +1,17 @@
+block,"image Q (batch, tokens, ch)","text K,V (batch, 77, dim)",image grid
+down_blocks.0.attentions.0.transformer_blocks.0.attn2,"(2, 4096, 320)","(2, 77, 768)",64x64
+down_blocks.0.attentions.1.transformer_blocks.0.attn2,"(2, 4096, 320)","(2, 77, 768)",64x64
+down_blocks.1.attentions.0.transformer_blocks.0.attn2,"(2, 1024, 640)","(2, 77, 768)",32x32
+down_blocks.1.attentions.1.transformer_blocks.0.attn2,"(2, 1024, 640)","(2, 77, 768)",32x32
+down_blocks.2.attentions.0.transformer_blocks.0.attn2,"(2, 256, 1280)","(2, 77, 768)",16x16
+down_blocks.2.attentions.1.transformer_blocks.0.attn2,"(2, 256, 1280)","(2, 77, 768)",16x16
+mid_block.attentions.0.transformer_blocks.0.attn2,"(2, 64, 1280)","(2, 77, 768)",8x8
+up_blocks.1.attentions.0.transformer_blocks.0.attn2,"(2, 256, 1280)","(2, 77, 768)",16x16
+up_blocks.1.attentions.1.transformer_blocks.0.attn2,"(2, 256, 1280)","(2, 77, 768)",16x16
+up_blocks.1.attentions.2.transformer_blocks.0.attn2,"(2, 256, 1280)","(2, 77, 768)",16x16
+up_blocks.2.attentions.0.transformer_blocks.0.attn2,"(2, 1024, 640)","(2, 77, 768)",32x32
+up_blocks.2.attentions.1.transformer_blocks.0.attn2,"(2, 1024, 640)","(2, 77, 768)",32x32
+up_blocks.2.attentions.2.transformer_blocks.0.attn2,"(2, 1024, 640)","(2, 77, 768)",32x32
+up_blocks.3.attentions.0.transformer_blocks.0.attn2,"(2, 4096, 320)","(2, 77, 768)",64x64
+up_blocks.3.attentions.1.transformer_blocks.0.attn2,"(2, 4096, 320)","(2, 77, 768)",64x64
+up_blocks.3.attentions.2.transformer_blocks.0.attn2,"(2, 4096, 320)","(2, 77, 768)",64x64
